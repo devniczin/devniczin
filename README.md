@@ -1,53 +1,48 @@
-# Olá, eu sou o Nicolas Araujo! 👋
+# Olá, eu sou o Nicolas Araújo! 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas (CST em Computer Software Engineering) na UNIG. Atualmente, estou focado em construir uma base sólida em engenharia de software, lógica de programação, bancos de dados e infraestrutura de TI.
-
----
-
-## 🚀 Sobre Mim
-- 🎓 Cursando Tecnólogo em ADS na UNIG (Previsão de formatura: 2028).
-- 🛠️ Experiência prática e autônoma em suporte técnico, manutenção de computadores e infraestrutura de redes.
-- 💡 Buscando minha primeira oportunidade de estágio ou suporte nível 1 (Help Desk / Desktop Support).
-- 🧠 Praticando o autodidatismo diariamente através de projetos pessoais de código.
+Estudante de Análise e Desenvolvimento de Sistemas (ADS) na UNIG, construindo o caminho para atuar com **Dados (Analista de Dados/BI → Engenharia de Dados)**.
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas (Em evolução constante)
+## 🎯 Sobre mim
 
-<table>
-  <tr>
-    <td align="center" width="30%">
-      <b>Lógica & Programação</b><br><br>
-      • Lógica de Programação<br>
-      • Estrutura de Dados<br>
-      • Algoritmos
-    </td>
-    <td align="center" width="35%">
-      <b>Infraestrutura & Suporte</b><br><br>
-      • Windows Server / 10 / 11<br>
-      • Hardware & Manutenção<br>
-      • Cabeamento Estruturado
-    </td>
-    <td align="center" width="35%">
-      <b>Ferramentas & Dev</b><br><br>
-      • Git & GitHub<br>
-      • VS Code<br>
-      • Pacote Office Avançado
-    </td>
-  </tr>
-</table>
+- 🎓 Cursando ADS na UNIG (semipresencial).
+- 📊 Foco atual: SQL, Python para análise de dados (pandas/numpy) e visualização (Power BI / matplotlib).
+- 🚴 Trabalho hoje como entregador autônomo — uso essa vivência prática (rotas, tempo, demanda) como fonte de dados reais para meus próprios projetos de análise.
+- 🧠 Autodidata, praticando kaizen: evolução técnica constante, um pouco a cada dia.
+- 🔍 Buscando minha primeira oportunidade como Analista de Dados/BI Júnior ou Estágio em Dados.
 
 ---
 
-## 📈 Meu Roteiro de Estudos Atual (Mitigando lacunas técnica)
-- [x] Configuração e Versionamento com Git/GitHub
-- [/] Domínio de Lógica de Programação e Algoritmos (Em andamento)
-- [ ] Primeiros passos com Linguagem Python / JavaScript
-- [ ] Fundamentos de Banco de Dados (SQL)
+## 🛠️ Stack em construção
+
+| Dados | Programação | Ferramentas |
+|---|---|---|
+| SQL | Python (pandas, numpy) | Git & GitHub |
+| Power BI / Looker Studio | Lógica de programação | VS Code |
+| Análise exploratória | Estrutura de dados | Jupyter Notebook |
 
 ---
 
-## 📫 Vamos nos conectar?
-- **LinkedIn:** [👉 Clique aqui para ver meu perfil no LinkedIn](https://www.linkedin.com/in/nicolasaraujocc/)
+## 📈 Roteiro de estudos atual
+
+- [x] Git & GitHub
+- [x] Lógica de programação
+- [ ] Python para dados (pandas/numpy)
+- [ ] SQL (consultas, joins, agregações)
+- [ ] Visualização de dados (Power BI / matplotlib)
+- [ ] Primeiro case de análise de dados end-to-end
+
+---
+
+## 📌 Projetos em destaque
+
+*(Atualizarei essa seção conforme os projetos abaixo forem publicados — nada aqui fica marcado como "em breve" sem link.)*
+
+---
+
+## 📫 Contato
+
+- **LinkedIn:** [in/nicolasaraujocc](https://www.linkedin.com/in/nicolasaraujocc/)
 - **E-mail:** araujosfcontato@gmail.com
 - **Localização:** Nova Iguaçu, RJ - Brasil
