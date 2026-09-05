@@ -37,7 +37,9 @@ Estudante de Análise e Desenvolvimento de Sistemas (ADS) na UNIG, construindo o
 
 ## 📌 Projetos em destaque
 
-*(Atualizarei essa seção conforme os projetos abaixo forem publicados — nada aqui fica marcado como "em breve" sem link.)*
+## 📌 Projetos em destaque
+
+- **[Análise de Tempo de Entrega](https://github.com/devniczin/analise-tempo-entrega-rj)** — Análise exploratória de 45 mil entregas: qual o real impacto de trânsito, clima, distância e múltiplas entregas simultâneas no tempo de entrega. Python, pandas, matplotlib/seaborn.
 
 ---
 
