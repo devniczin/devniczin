@@ -28,7 +28,7 @@ Estudante de Análise e Desenvolvimento de Sistemas (ADS) na UNIG, construindo o
 
 - [x] Git & GitHub
 - [x] Lógica de programação
-- [ ] Python para dados (pandas/numpy)
+- [x] Python para dados (pandas/numpy)
 - [ ] SQL (consultas, joins, agregações)
 - [ ] Visualização de dados (Power BI / matplotlib)
 - [ ] Primeiro case de análise de dados end-to-end
