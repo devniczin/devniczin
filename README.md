@@ -1,32 +1,32 @@
 # Hi, I'm Nicolas Araújo
 
-### AI Automation Builder for E-commerce
+### AI Website Builder & Automation Specialist for E-commerce
 
-I build online stores, AI agents, and automations that help e-commerce businesses sell and operate more efficiently. My focus is practical AI automation for e-commerce: customer support, content workflows, and store monitoring.
+I create websites and online stores with AI-assisted coding — including vibe coding workflows with Claude Code and Codex — and I optimize and automate e-commerce operations. That means building the site or store, improving SEO and conversion, and automating customer support, content, and store monitoring.
 
 Based in Nova Iguaçu, RJ, Brazil.
 
 ## What I do
 
-- Build and optimize online stores
-- Create AI agents for customer support and store operations
-- Automate repetitive e-commerce content and operational tasks
-- Monitor stores for issues that affect sales and customer experience
-- Apply SEO to help products and stores get found
+- **Build websites and online stores with AI and code** — fast, practical builds using AI-assisted development (Claude Code, Codex) alongside Python, PHP, and platforms such as Wix when they fit the project
+- **Optimize stores for SEO and conversion** — structure, content, and product pages that help stores get found and sell
+- **Automate customer support** — AI agents that answer common questions and assist shoppers
+- **Automate content workflows** — product and marketing content for e-commerce
+- **Monitor stores** — checks for availability and operational issues that affect sales
 
 ## Live proof: PawzioShop
 
-[PawzioShop](https://www.pawzioshop.com) is my live e-commerce project and real-world testing ground. It is where I apply and validate ideas for online stores, AI agents, automations, and SEO in a working store environment.
+[PawzioShop](https://www.pawzioshop.com) is my live e-commerce project and real-world testing ground. It is where I apply and validate ideas for websites, online stores, SEO, conversion, AI agents, and automations in a working store — not just a platform exercise.
 
 ## Featured projects
 
-- **[Pawzio Support Agent](https://github.com/devniczin/pawzio-support-agent)** — Building an AI customer-support agent for PawzioShop and e-commerce stores.
+- **[Pawzio Support Agent](https://github.com/devniczin/pawzio-support-agent)** — AI customer-support agent for PawzioShop and e-commerce stores.
 - **[E-commerce Content Automation](https://github.com/devniczin/ecommerce-content-automation)** — Automating product and marketing content workflows for online stores.
 - **[Store Monitor](https://github.com/devniczin/store-monitor)** — Monitoring online stores for availability and operational issues.
 
-## Skills
+## Tools & skills
 
-Python · PHP · MySQL · Git · Wix · SEO · AI automation · E-commerce
+Claude Code · Codex · AI-assisted / vibe coding · Python · PHP · MySQL · Git · Wix · SEO · E-commerce automation
 
 ## Contact
 
