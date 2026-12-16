@@ -1,48 +1,35 @@
-# Olá, eu sou o Nicolas Araújo! 👋
+# Hi, I'm Nicolas Araújo
 
-Estudante de Análise e Desenvolvimento de Sistemas (ADS) na UNIG, construindo o caminho para atuar com **Dados (Analista de Dados/BI → Engenharia de Dados)**.
+### AI Automation Builder for E-commerce
 
----
+I build online stores, AI agents, and automations that help e-commerce businesses sell and operate more efficiently. My focus is practical AI automation for e-commerce: customer support, content workflows, and store monitoring.
 
-## 🎯 Sobre mim
+Based in Nova Iguaçu, RJ, Brazil.
 
-- 🎓 Cursando ADS na UNIG (semipresencial).
-- 📊 Foco atual: SQL, Python para análise de dados (pandas/numpy) e visualização (Power BI / matplotlib).
-- 🚴 Trabalho hoje como entregador autônomo — uso essa vivência prática (rotas, tempo, demanda) como fonte de dados reais para meus próprios projetos de análise.
-- 🧠 Autodidata, praticando kaizen: evolução técnica constante, um pouco a cada dia.
-- 🔍 Buscando minha primeira oportunidade como Analista de Dados/BI Júnior ou Estágio em Dados.
+## What I do
 
----
+- Build and optimize online stores
+- Create AI agents for customer support and store operations
+- Automate repetitive e-commerce content and operational tasks
+- Monitor stores for issues that affect sales and customer experience
+- Apply SEO to help products and stores get found
 
-## 🛠️ Stack em construção
+## Live proof: PawzioShop
 
-| Dados | Programação | Ferramentas |
-|---|---|---|
-| SQL | Python (pandas, numpy) | Git & GitHub |
-| Power BI / Looker Studio | Lógica de programação | VS Code |
-| Análise exploratória | Estrutura de dados | Jupyter Notebook |
+[PawzioShop](https://www.pawzioshop.com) is my live e-commerce project and real-world testing ground. It is where I apply and validate ideas for online stores, AI agents, automations, and SEO in a working store environment.
 
----
+## Featured projects
 
-## 📈 Roteiro de estudos atual
+- **[Pawzio Support Agent](https://github.com/devniczin/pawzio-support-agent)** — Building an AI customer-support agent for PawzioShop and e-commerce stores.
+- **[E-commerce Content Automation](https://github.com/devniczin/ecommerce-content-automation)** — Automating product and marketing content workflows for online stores.
+- **[Store Monitor](https://github.com/devniczin/store-monitor)** — Monitoring online stores for availability and operational issues.
 
-- [x] Git & GitHub
-- [x] Lógica de programação
-- [x] Python para dados (pandas/numpy)
-- [ ] SQL (consultas, joins, agregações)
-- [ ] Visualização de dados (Power BI / matplotlib)
-- [ ] Primeiro case de análise de dados end-to-end
+## Skills
 
----
+Python · PHP · MySQL · Git · Wix · SEO · AI automation · E-commerce
 
-## 📌 Projetos em destaque
+## Contact
 
-- **[Análise de Tempo de Entrega](https://github.com/devniczin/analise-tempo-entrega-rj)** — Análise exploratória de 45 mil entregas: qual o real impacto de trânsito, clima, distância e múltiplas entregas simultâneas no tempo de entrega. Python, pandas, matplotlib/seaborn.
-
----
-
-## 📫 Contato
-
-- **LinkedIn:** [in/nicolasaraujocc](https://www.linkedin.com/in/nicolasaraujocc/)
-- **E-mail:** araujosfcontato@gmail.com
-- **Localização:** Nova Iguaçu, RJ - Brasil
+- **Email:** [araujosfcontato@gmail.com](mailto:araujosfcontato@gmail.com)
+- **LinkedIn:** [linkedin.com/in/nicolasaraujocc](https://www.linkedin.com/in/nicolasaraujocc/)
+- **Website:** [pawzioshop.com](https://www.pawzioshop.com)
