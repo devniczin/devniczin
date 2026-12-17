@@ -8,13 +8,13 @@ Based in Nova Iguaçu, RJ, Brazil.
 
 ## What I do
 
-- **Build websites with AI and code** — fast, practical builds using AI-assisted development (Claude Code, Codex) alongside Python, PHP, and platforms such as Wix when they fit the project
+- **Build websites with AI and code** — fast, practical builds using AI-assisted development (Claude Code, Codex) alongside Python and PHP
 - **Optimize for SEO and conversion** — structure, content, and pages that help websites and stores get found and convert visitors
 - **Automate processes** — AI agents and automations for customer support, content workflows, monitoring, and other repetitive tasks
 
 ## Live proof: PawzioShop
 
-[PawzioShop](https://www.pawzioshop.com) is my own online store and live testing ground, where I apply and validate ideas for websites, SEO, conversion, and automation in a real business. It is my own store — I build websites, optimize, and automate for clients; I do not offer done-for-you dropshipping businesses as a service.
+[PawzioShop](https://www.pawzioshop.com) is my own online store and live testing ground, where I apply and validate ideas for websites, SEO, conversion, and automation in a real business. It is my own store — I build websites, optimize, and automate for clients; I do not offer done-for-you dropshipping businesses as a service. Running PawzioShop as a dropshipping store has also given me hands-on experience with Wix and DSers in that specific context.
 
 ## Featured projects
 
@@ -24,7 +24,7 @@ Based in Nova Iguaçu, RJ, Brazil.
 
 ## Tools & skills
 
-Claude Code · Codex · AI-assisted / vibe coding · Python · PHP · MySQL · Git · Wix · SEO · Automation
+Claude Code · Codex · AI-assisted / vibe coding · Python · PHP · MySQL · Git · SEO · Automation
 
 ## Contact
 
