@@ -1,6 +1,6 @@
 # Nicolas Araújo — Web Developer
 
-I build websites, landing pages, web applications and automations for small businesses, and I'm building my own SaaS products around real problems (first micro-SaaS in validation, nothing launched yet). Fixed scope, transparent pricing, async written communication. AI speeds up execution; I own the result.
+I build websites, landing pages and automations for small businesses, and I'm validating SaaS ideas around real problems (nothing launched yet). Fixed scope, transparent pricing, async written communication in English and Portuguese. AI speeds up execution; I own the result.
 
 **Services & fixed pricing:** quick website fix US$79/£65/€75 · landing page US$199/£159/€179 · essential website US$399/£319/€359 · monthly care US$79/£65/€75 — 50% to start, 50% on final approval. Brazil: R$397 / R$697 / R$1.497 / R$197-mês.
 
@@ -15,7 +15,10 @@ I build websites, landing pages, web applications and automations for small busi
 
 ## Tools & skills
 
-Claude Code · Codex · AI-assisted / vibe coding · Python · PHP · MySQL · Git · SEO · Automation
+- **Development:** HTML, CSS, JavaScript, Python, Git/GitHub, Cloudflare Pages
+- **Applied:** landing pages, essential websites, responsive design, Python automations, technical SEO
+- **Tools:** Claude Code, Codex — AI-assisted development with human review
+- **Learning:** web apps and SaaS (validating ideas; nothing launched yet)
 
 ## Contact
 
