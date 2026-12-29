@@ -1,28 +1,10 @@
-# Hi, I'm Nicolas Araújo
+# Nicolas Araújo — Web Developer
 
-### AI Website Builder & Automation Specialist
+I build websites, landing pages, web applications and automations for small businesses, and I'm building my own SaaS products around real problems (first micro-SaaS in validation, nothing launched yet). Fixed scope, transparent pricing, async written communication. AI speeds up execution; I own the result.
 
-Websites first: I build business sites, landing pages, and online stores with AI-assisted coding, including vibe coding workflows with Claude Code and Codex. I also optimize websites for SEO and conversion, and build small Python automation prototypes for repetitive e-commerce tasks.
+**Services & fixed pricing:** quick website fix US$79/£65/€75 · landing page US$199/£159/€179 · essential website US$399/£319/€359 · monthly care US$79/£65/€75 — 50% to start, 50% on final approval. Brazil: R$397 / R$697 / R$1.497 / R$197-mês.
 
-Based in Nova Iguaçu, RJ, Brazil. Remote and async-first, with written communication in English or Portuguese. My English is reading and writing, with AI/translation support and careful review.
-
-## Portfolio and pricing
-
-- **Portfolio (English):** [nicolas-araujo.pages.dev/en](https://nicolas-araujo.pages.dev/en) — services, demos, verified work, and pricing
-- **Pricing outside Brazil:** Website/SEO fix US$79 / £65 / €75 · Landing/sales page US$199 / £159 / €179 · Essential website US$399 / £319 / €359 · Monthly care US$79 / £65 / €75 per month
-- **Brazil pricing:** see the [Portuguese portfolio page](https://nicolas-araujo.pages.dev/)
-
-Fixed scope and agreed revisions, 50% to start and 50% on delivery/publication. No promise of rankings, traffic, or sales.
-
-## What I do
-
-- **Build websites with AI and code** — fast, practical builds using AI-assisted development (Claude Code, Codex) alongside Python and PHP
-- **Optimize for SEO and conversion** — structure, content, and pages that help websites and stores get found and convert visitors
-- **Automate repetitive tasks** — Python CLI prototypes for customer-support FAQs, product content, and store monitoring; these are template/keyword-based tools, not LLMs
-
-## Live proof: PawzioShop
-
-[PawzioShop](https://www.pawzioshop.com) is my own online store and live testing ground, where I apply and validate ideas for websites, SEO, conversion, and automation in a real business. It is my own store — I build websites, optimize, and automate for clients; I do not offer done-for-you dropshipping businesses as a service.
+**Proof:** PawzioShop (my own store, not a client) · portfolio · projects below — prototypes labelled honestly, with limits.
 
 ## Featured projects
 
